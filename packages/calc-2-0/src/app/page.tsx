@@ -80,17 +80,17 @@ export default function Calculator() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-100 to-orange-200 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center p-4">
       <div className="bg-white rounded-3xl shadow-2xl p-6 w-full max-w-sm">
         {/* Header */}
         <div className="text-center mb-6">
-          <h1 className="text-2xl font-bold text-orange-800 mb-2">Orange Calculator</h1>
-          <div className="w-16 h-1 bg-orange-500 mx-auto rounded-full"></div>
+          <h1 className="text-2xl font-bold text-blue-800 mb-2">Blue Calculator</h1>
+          <div className="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
         </div>
 
         {/* Display */}
-        <div className="bg-orange-50 rounded-2xl p-4 mb-6 border-2 border-orange-200">
-          <div className="text-right text-3xl font-mono text-orange-900 min-h-[3rem] flex items-center justify-end overflow-hidden">
+        <div className="bg-blue-50 rounded-2xl p-4 mb-6 border-2 border-blue-200">
+          <div className="text-right text-3xl font-mono text-blue-900 min-h-[3rem] flex items-center justify-end overflow-hidden">
             {display}
           </div>
         </div>
@@ -100,19 +100,19 @@ export default function Calculator() {
           {/* Row 1 */}
           <button
             onClick={clear}
-            className="col-span-2 bg-orange-500 hover:bg-orange-600 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
+            className="col-span-2 bg-blue-500 hover:bg-blue-600 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
           >
             Clear
           </button>
           <button
             onClick={() => performOperation('÷')}
-            className="bg-orange-400 hover:bg-orange-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
+            className="bg-blue-400 hover:bg-blue-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
           >
             ÷
           </button>
           <button
             onClick={() => performOperation('×')}
-            className="bg-orange-400 hover:bg-orange-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
+            className="bg-blue-400 hover:bg-blue-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
           >
             ×
           </button>
@@ -120,25 +120,25 @@ export default function Calculator() {
           {/* Row 2 */}
           <button
             onClick={() => inputNumber('7')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             7
           </button>
           <button
             onClick={() => inputNumber('8')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             8
           </button>
           <button
             onClick={() => inputNumber('9')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             9
           </button>
           <button
             onClick={() => performOperation('-')}
-            className="bg-orange-400 hover:bg-orange-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
+            className="bg-blue-400 hover:bg-blue-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
           >
             -
           </button>
@@ -146,25 +146,25 @@ export default function Calculator() {
           {/* Row 3 */}
           <button
             onClick={() => inputNumber('4')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             4
           </button>
           <button
             onClick={() => inputNumber('5')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             5
           </button>
           <button
             onClick={() => inputNumber('6')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             6
           </button>
           <button
             onClick={() => performOperation('+')}
-            className="bg-orange-400 hover:bg-orange-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
+            className="bg-blue-400 hover:bg-blue-500 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
           >
             +
           </button>
@@ -172,25 +172,25 @@ export default function Calculator() {
           {/* Row 4 */}
           <button
             onClick={() => inputNumber('1')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             1
           </button>
           <button
             onClick={() => inputNumber('2')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             2
           </button>
           <button
             onClick={() => inputNumber('3')}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             3
           </button>
           <button
             onClick={handleEquals}
-            className="row-span-2 bg-orange-600 hover:bg-orange-700 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
+            className="row-span-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg"
           >
             =
           </button>
@@ -198,13 +198,13 @@ export default function Calculator() {
           {/* Row 5 */}
           <button
             onClick={() => inputNumber('0')}
-            className="col-span-2 bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="col-span-2 bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             0
           </button>
           <button
             onClick={inputDecimal}
-            className="bg-orange-100 hover:bg-orange-200 text-orange-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-orange-300"
+            className="bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold py-4 px-6 rounded-xl transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-lg border border-blue-300"
           >
             .
           </button>
@@ -212,9 +212,16 @@ export default function Calculator() {
 
         {/* Footer */}
         <div className="text-center mt-6">
-          <p className="text-orange-600 text-sm">🧮 Orange Calculator v2.0</p>
+          <p className="text-blue-600 text-sm">🧮 Blue Calculator v2.0</p>
         </div>
       </div>
     </div>
   );
 }
+
+
+
+
+
+
+
