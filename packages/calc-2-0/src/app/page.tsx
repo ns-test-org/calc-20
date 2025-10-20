@@ -7,8 +7,15 @@ export default function Calculator() {
   const [previousValue, setPreviousValue] = useState<number | null>(null);
   const [operation, setOperation] = useState<string | null>(null);
   const [waitingForOperand, setWaitingForOperand] = useState(false);
+  const [isShaking, setIsShaking] = useState(false);
+
+  const triggerShake = () => {
+    setIsShaking(true);
+    setTimeout(() => setIsShaking(false), 300);
+  };
 
   const inputNumber = (num: string) => {
+    triggerShake();
     if (waitingForOperand) {
       setDisplay(num);
       setWaitingForOperand(false);
@@ -18,6 +25,7 @@ export default function Calculator() {
   };
 
   const inputDecimal = () => {
+    triggerShake();
     if (waitingForOperand) {
       setDisplay('0.');
       setWaitingForOperand(false);
@@ -27,6 +35,7 @@ export default function Calculator() {
   };
 
   const clear = () => {
+    triggerShake();
     setDisplay('0');
     setPreviousValue(null);
     setOperation(null);
@@ -34,6 +43,7 @@ export default function Calculator() {
   };
 
   const performOperation = (nextOperation: string) => {
+    triggerShake();
     const inputValue = parseFloat(display);
 
     if (previousValue === null) {
@@ -68,6 +78,7 @@ export default function Calculator() {
   };
 
   const handleEquals = () => {
+    triggerShake();
     const inputValue = parseFloat(display);
 
     if (previousValue !== null && operation) {
@@ -81,7 +92,7 @@ export default function Calculator() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center p-4">
-      <div className="bg-white rounded-3xl shadow-2xl p-6 w-full max-w-sm">
+      <div className={`bg-white rounded-3xl shadow-2xl p-6 w-full max-w-sm ${isShaking ? 'shake' : ''}`}>
         {/* Header */}
         <div className="text-center mb-6">
           <h1 className="text-2xl font-bold text-blue-800 mb-2">Blue Calculator</h1>
@@ -218,6 +229,13 @@ export default function Calculator() {
     </div>
   );
 }
+
+
+
+
+
+
+
 
 
 
